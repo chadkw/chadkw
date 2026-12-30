@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="Fourier series drawing the name Chad" />
+<img src="signal.svg" width="100%" alt="Moving signal wave" />
 
 ### Hi, I'm Chad
 
