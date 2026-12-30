@@ -1,4 +1,4 @@
-<img src="signal.svg" width="100%" alt="Moving signal wave" />
+<img src="signal-loop.svg" width="100%" alt="Moving signal wave" />
 
 ### Hi, I'm Chad
 
